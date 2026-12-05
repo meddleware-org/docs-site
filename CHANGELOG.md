@@ -4,6 +4,21 @@ All notable changes to `@meddleware/docs` are documented here.
 
 ## [Unreleased]
 
+## [0.0.56] - 2026-12-05
+
+### Added
+- Every page's footer carries the trading disclosure a company's website must show ("Meddleware is a trading name of Meddleware Ltd,
+  registered in England and Wales, company no. 17599393. Registered office: …" and a contact address), from `@meddleware/vitepress-theme` 0.0.10.
+- "How we treat your data" says who "we" are (the company's particulars) and gives the privacy address, `privacy@meddleware.co.uk`.
+
+### Fixed
+- "Security and privacy", Legal notices: it said every footer links to the copyright and copyleft notices, which was not true (the footer's
+  Kopimi mark links to the Kopimi notice). It now names the company, the footer's disclosure and contact address, the Kopimi notice, and the
+  privacy address.
+
+### Changed
+- `@meddleware/vitepress-theme` ^0.0.10, `@meddleware/ui` ^0.1.48 and `@meddleware/design-tokens` ^0.1.15.
+
 ## [0.0.55] - 2026-11-27
 
 - Documentation pass (workspace documentation standard): every code file has a header and line-level comments, every declaration a doc comment; `CONTRIBUTING.md` and `AGENTS.md` are new. The files synced from `@meddleware/frontend-config` now carry that package's commented templates (`npx mw-sync --write`). The npm-publish workflow's "not configured" warning had a garbled word and now reads "npm publishing is not configured". The built site is identical to the previous commit's.

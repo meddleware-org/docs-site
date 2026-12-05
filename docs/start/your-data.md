@@ -8,6 +8,11 @@ description: What Meddleware can see and keep, what your browser stores, and wha
 The short version: we ask for nothing about you, we store nothing in your browser until you ask, and we never track you, show you
 adverts or sell data. The full detail is on [Security and privacy](/blockchain/sui/security-and-privacy).
 
+## Who we are
+
+"We" are Meddleware, a trading name of Meddleware Ltd, registered in England and Wales, company no. 17599393 (registered office: 66 Paul
+Street, London EC2A 4NA). For a question about your data, email **privacy@meddleware.co.uk**.
+
 ## What we see
 
 - **Visits to our sites**: the time, the page and your IP address, as with any website. Traffic passes through Cloudflare, which carries

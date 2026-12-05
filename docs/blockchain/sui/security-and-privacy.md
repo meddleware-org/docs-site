@@ -101,12 +101,15 @@ networks can be reset and their tokens have no value, so do not rely on anything
 
 ## Legal notices
 
-Every page footer links to Meddleware's legal notices, which stand on their own:
+Meddleware is a trading name of Meddleware Ltd, registered in England and Wales, company no. 17599393. Registered office: 66 Paul Street,
+London EC2A 4NA. Every page footer says so, with a contact address (**hello@meddleware.co.uk**), and its Kopimi mark links to the
+[Kopimi notice](https://meddleware.co.uk/legal/powr.broccoli-kopimi.pdf). The other notices stand on their own:
 
 - [Copyright notice](https://meddleware.co.uk/legal/copyright.html)
 - [Copyleft notice](https://meddleware.co.uk/legal/copyleft.html)
 
-The Meddleware software is released under the BSD Zero Clause Licence (0BSD).
+The Meddleware software is released under the BSD Zero Clause Licence (0BSD). For a question about your data, email
+**privacy@meddleware.co.uk**.
 
 ## Reporting a security problem
 
