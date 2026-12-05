@@ -44,9 +44,9 @@
   },
   "dependencies": {
     "@meddleware/access-gate-client": "^0.0.14",
-    "@meddleware/design-tokens": "^0.1.15",
+    "@meddleware/design-tokens": "^0.1.16",
     "@meddleware/sealed-storage-client": "^0.0.28",
-    "@meddleware/ui": "^0.1.48",
+    "@meddleware/ui": "^0.1.49",
     "@meddleware/vitepress-theme": "^0.0.10"
   },
   "devDependencies": {

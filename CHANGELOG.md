@@ -17,7 +17,7 @@ All notable changes to `@meddleware/docs` are documented here.
   privacy address.
 
 ### Changed
-- `@meddleware/vitepress-theme` ^0.0.10, `@meddleware/ui` ^0.1.48 and `@meddleware/design-tokens` ^0.1.15.
+- `@meddleware/vitepress-theme` ^0.0.10, `@meddleware/ui` ^0.1.49 and `@meddleware/design-tokens` ^0.1.16.
 
 ## [0.0.55] - 2026-11-27
 
