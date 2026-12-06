@@ -4,6 +4,8 @@
 
 The full text of this site in one file: [llms-full.txt](https://docs.meddleware.co.uk/llms-full.txt). Developer documentation (SDKs, PTB patterns, integration, self-hosting): [meddleware.dev/llms.txt](https://meddleware.dev/llms.txt).
 
+Which Sui network a tool runs on is stated at the top of the overview page and in the dashboard's network selector: read it there rather than assuming. A tool is on mainnet only when that notice says so.
+
 ## Start here
 
 - [Overview](https://docs.meddleware.co.uk/)

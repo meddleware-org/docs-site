@@ -4,6 +4,12 @@ All notable changes to `@meddleware/docs` are documented here.
 
 ## [Unreleased]
 
+## [0.0.57] - 2026-12-06
+
+### Added
+- A sitemap (`/sitemap.xml`, written by VitePress at build time) and a `Sitemap:` line in `robots.txt`; site-level Open Graph tags.
+- `llms.txt` tells an agent to read which network a tool runs on from the overview notice or the dashboard, not to assume it.
+
 ## [0.0.56] - 2026-12-05
 
 ### Added

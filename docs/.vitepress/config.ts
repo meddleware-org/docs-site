@@ -149,10 +149,18 @@ export default baseConfig({
   description: "How to use Meddleware's tools, what they cost, and what we can and cannot see.",
   // Meddleware's own funds, in public.
   footerLinks: [{ text: 'Treasury', link: 'https://treasury.meddleware.co.uk' }],
+  // What a link preview and a crawler read before the page: the site, its kind and its language (each page's own title and description come from its front matter).
+  head: [
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'Meddleware guides' }],
+    ['meta', { property: 'og:locale', content: 'en_GB' }],
+  ],
   nav,
   sidebar,
   // Site-specific settings.
   extra: {
+    // The sitemap (sitemaps.org protocol) is written at build time, and robots.txt names it.
+    sitemap: { hostname: 'https://docs.meddleware.co.uk' },
     // The per-service `api/` subtrees are generated at build time by scripts/gen-api.mjs (TypeDoc);
     // their exact filenames depend on the TypeDoc version, so don't fail the build on links into them.
     // Links into the generated API reference are not checked.
