@@ -53,9 +53,9 @@ Approximate network gas per action on mainnet, estimated from testnet measuremen
 | Create a gate | 0.0053 SUI |
 | Register a Walrus blob (storage start) | 0.0031 SUI |
 | Certify a Walrus blob | 0.0001 SUI |
-| Publish a coin with Token Issuance | 0.019 SUI |
+| Publish a coin with Token Issuance | about 1.05 SUI (measured 2026-12-06; Sui now charges about 1 SUI to run a package publish) |
 
-Making a coin needs your wallet to allow up to 0.5 SUI of gas as a budget. That is a ceiling, not a charge: you pay only what is used.
+Making a coin needs your wallet to allow up to 1.5 SUI of gas as a budget. That is a ceiling, not a charge: you pay only what is used.
 
 ## Things with no fee
 

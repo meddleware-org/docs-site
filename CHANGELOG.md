@@ -4,6 +4,11 @@ All notable changes to `@meddleware/docs` are documented here.
 
 ## [Unreleased]
 
+## [0.0.58] - 2026-12-06
+
+### Fixed
+- Token Issuance pages state the real network gas of a coin publish: about 1.05 SUI (measured on testnet and mainnet on 2026-12-06; it was about 0.02 SUI), the app allows up to 1.5 SUI as a budget, and a wallet needs about 3.5 SUI with the 2 SUI platform fee.
+
 ## [0.0.57] - 2026-12-06
 
 ### Added

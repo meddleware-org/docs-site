@@ -9,8 +9,8 @@ A walkthrough of the [Token Issuance app](https://sui-token-issuance.meddleware.
 first: it explains which choices are permanent. You need a [Sui wallet](/blockchain/sui/getting-started) set to Sui testnet; see
 [Getting started](/blockchain/sui/getting-started#where-the-tools-run) for which networks are live.
 
-Before you start, have in your wallet about **2.5 SUI** or more: the 2 SUI platform fee plus room for the gas budget (the app asks the
-wallet to allow up to 0.5 SUI of gas; the real cost is a small fraction of that and the unused part is not charged).
+Before you start, have in your wallet about **3.5 SUI** or more: the 2 SUI platform fee plus room for the gas budget (the app asks the
+wallet to allow up to 1.5 SUI of gas; the real cost is about 1.05 SUI and the unused part is not charged).
 
 The app has two tabs: **Deploy** and **My Tokens**. Press **Connect wallet** first ("Connect a Sui wallet to deploy your token.").
 

@@ -29,7 +29,7 @@ on-chain documentation of what your coin can do. This page describes testnet;
 | Item | Value (current default) | Paid to |
 | --- | --- | --- |
 | Platform fee | 2 SUI, once per coin, inside the publish transaction | the platform treasury |
-| Network gas | a small fraction of a SUI (about 0.02 SUI for the publish, measured); the app allows up to 0.5 SUI as a budget, and you pay only the gas actually used | Sui validators |
+| Network gas | about 1.05 SUI for the publish (measured 2026-12-06: Sui charges about 1 SUI to run a package publish); the app allows up to 1.5 SUI as a budget, and you pay only the gas actually used | Sui validators |
 | Fees on your coin's transfers | none | n/a |
 
 See [Fees](/blockchain/sui/fees) for how these are set and when they may change.
