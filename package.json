@@ -43,7 +43,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@meddleware/access-gate-client": "^0.0.14",
+    "@meddleware/access-gate-client": "^0.0.15",
     "@meddleware/design-tokens": "^0.1.16",
     "@meddleware/sealed-storage-client": "^0.0.28",
     "@meddleware/ui": "^0.1.49",
@@ -52,9 +52,9 @@
   "devDependencies": {
     "@lhci/cli": "^0.16.1",
     "@meddleware/access-gate-gateway-client": "^0.0.23",
-    "@meddleware/access-gate-sui": "^0.0.14",
+    "@meddleware/access-gate-sui": "^0.0.16",
     "@meddleware/frontend-config": "^0.0.19",
-    "@meddleware/sealed-storage-sui": "^0.0.13",
+    "@meddleware/sealed-storage-sui": "^0.0.14",
     "@meddleware/token-issuance-template-sui": "^1.0.15",
     "@meddleware/walrus-storage-client": "^0.0.36",
     "@mysten/seal": "^1.5.0",
