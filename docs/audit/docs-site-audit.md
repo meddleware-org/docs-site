@@ -3,7 +3,7 @@
 **Classification:** Internal security review
 **Project:** `repos/docs-site` — `@meddleware/docs-site`, VitePress user documentation (`docs.meddleware.co.uk`)
 **Project type:** Static site (VitePress)
-**Template:** AUDIT_TEMPLATE.md (2026-11-01) + AUDIT_TEMPLATE_TS.md (2026-11-01) + AUDIT_TEMPLATE_VUE.md (2026-10-08, hosting-header rows) + AUDIT_TEMPLATE_IMG.md (2026-10-08) + AUDIT_TEMPLATE_SITE.md (2026-09-30) + AUDIT_TEMPLATE_A11Y.md (2026-11-01)
+**Template:** AUDIT_TEMPLATE.md (2026-11-01) + AUDIT_TEMPLATE_TS.md (2026-11-01) + AUDIT_TEMPLATE_VUE.md (2026-11-01, hosting-header rows) + AUDIT_TEMPLATE_IMG.md (2026-10-08) + AUDIT_TEMPLATE_SITE.md (2026-09-30) + AUDIT_TEMPLATE_A11Y.md (2026-11-01)
 **Package manager / lockfile:** npm 11, committed (also copied into the image for SBOM tools)   **Module format:** ESM (build scripts `.mjs`, VitePress config and theme TypeScript)   **Publish model:** image + npm package (ships `docs/`, `scripts/` and config; `NPM_PUBLISH` opt-in, enabled — `@meddleware/docs-site` 0.0.33 is on npm)
 **Runtime targets:** browser (static HTML); Node 24 for the build   **Peer dependencies:** none
 **Generator:** vitepress 2.0.0-alpha.20 (vue 3.5.44, TypeScript 6.0.3), typedoc 0.28.20 with typedoc-plugin-markdown 4.14.0; vitest 5.0.5 (unit tests)
@@ -338,7 +338,7 @@ default was the only remaining problem.
 
 ### F21 — Self-hosted registry mirror and registry credentials
 
-**Severity:** Info   **Disposition:** DEFERRED (maintainer; `OPERATOR_TASKS.md` "Image registry credentials — record scope and rotation")
+**Severity:** Info   **Disposition:** DEFERRED (FU-0009; maintainer; `OPERATOR_TASKS.md` "Image registry credentials — record scope and rotation")
 **Where:** `docker-publish.yml` `mirror-private` job (`continue-on-error: true`); `QUAY_TOKEN`, `DOCKERHUB_TOKEN`
 **Issue:** the `mirror-private` job (a digest-preserving copy of the published, signed image, not a rebuild) fails without registry credentials; the quay.io and Docker Hub
 tokens are long-lived and not yet inventoried.
@@ -717,3 +717,4 @@ fails the image). The production build and both generators run from a clean chec
   - **Verified:** `npm run build` (31 llms-full pages, dist audit check); the built `dist/` has `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest`, one svg icon link per page, no `.woff2` or font preload, the mark in the nav bar. New `tests/dist.test.mjs` (12 tests, run in CI after the build with `REQUIRE_DIST=1`), the `img-src` pin in `tests/csp.test.mjs` and the pointer tests in `tests/content.test.mjs`: vitest 62 tests in 6 files; type-check, eslint, `check:csp` (245 HTML files), `check:licenses`, `check:network`, `mw-audit-gate` (2 allowlisted, 0 open), `mw-sync --check` pass; lhci has only the two existing performance warnings (0.81 and 0.83 against 0.9; accessibility and best practices pass); five-browser Playwright (`E2E_BROWSERS=all`, CI font): 880 passed.
   - **Findings:** none changed status. F19 (`img-src ... https:` left open on 2026-10-22) is now closed in fact by the CSP change; the finding text was not edited. FU-0065 (facts that could not be verified) is untouched and still open.
 - 2026-11-26 — Part B documentation pass: read every tracked file against the documentation standard and annotated it (68 measured files meet it); recorded F28 (documentation drift, RESOLVED); applied the RFC, IOP, PRIV and CONF lenses for the first time (front matter in the Part B section); `npm ci` (Node 26), `npm run type-check`, `npm run lint`, `npm test` (65 passed), `npm run build`, `npm run check:csp`, `REQUIRE_DIST=1 npx vitest run tests/dist.test.mjs` (12 passed) and `npx playwright test --project=chromium` (188 passed, the shared storage suite included); the built bundle is unchanged.
+- 2026-12-10 — lens-date reconciliation. The VUE lens changed on 2026-11-01 (D106 test hooks cover module aliases and need the scan in the image build; D113 harness absent from every artefact). F27 already records the facts for this site: no test mode, no `e2e/` and no audit page in the tarball, `check-dist-no-audit.mjs` last in the build, `check:csp` in CI and the image build. No disposition change; the Template line now cites the 2026-11-01 VUE date.

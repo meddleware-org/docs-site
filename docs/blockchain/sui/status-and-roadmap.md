@@ -65,6 +65,20 @@ Where available, **Verifiable record of this roadmap** opens a panel with a sign
 SHA-256 fingerprint, the signature, the Walrus blob and how long it is stored. It lets you check the roadmap without trusting the website: fetch the
 blob, confirm its SHA-256 matches, and verify the signature over the blob's bytes as a Sui personal message against the signer's address.
 
+#### The signer's address
+
+A signature proves "signed by this key", so the check is only as strong as an address you got from somewhere other than the roadmap page. This
+page is that second source; the same address is in the [content hub's README](https://github.com/meddleware-org/content-hub-service#the-roadmap-snapshot-signer)
+on GitHub. Compare all three.
+
+| Network | Signer address | Since |
+| --- | --- | --- |
+| Sui testnet | `0xbc02c5722a12687bee72c284f4683ff50c063a29e1b44884316a02cc2fd6ecbb` | 2026-10-30 |
+
+If the key is ever replaced (or may have leaked), the new address and a notice are added to this table and the README before the roadmap is signed with
+it; snapshots signed by an earlier key stay valid for that key, and a notice names any period to treat as unverified. The mainnet signer is added when the
+platform starts publishing on mainnet.
+
 ## Where the tools run
 
 Neither page tells you which Sui networks the tools are live on. For that, see

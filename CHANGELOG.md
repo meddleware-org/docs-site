@@ -4,6 +4,17 @@ All notable changes to `@meddleware/docs` are documented here.
 
 ## [Unreleased]
 
+## [0.0.59] - 2026-12-10
+
+### Added
+
+- The Status and roadmap page lists the roadmap snapshot signer's address (testnet) as an independent source to compare with, and says how a replacement is announced (FU-0074).
+
+### Fixed
+
+- The FAQ said Token Issuance needs about 2.5 SUI; the wallet needs about 3.5 SUI (2 SUI fee plus up to 1.5 SUI of gas), as the walkthrough says (FU-0250).
+- Spelling (D117, FU-0064): The access-gate on-chain pages say `Meddleware` (they said `MeddleWare`).
+
 ## [0.0.58] - 2026-12-06
 
 ### Fixed

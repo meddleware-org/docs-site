@@ -38,7 +38,7 @@ The tool and your wallet must be on the same Sui network, and the tool must be d
 - **"The connected wallet account changed; rebuild the transaction and try again."** or **"The selected network changed; rebuild the transaction and try again."**
   You switched account or network while the action was in progress. Do the action again from the start.
 - **"This wallet cannot sign transactions."** or **"This wallet cannot sign personal messages."** Your wallet lacks a feature the tool needs. Use another wallet.
-- **Not enough SUI.** Every transaction needs SUI for gas. Add some (on testnet, from the faucet). Token Issuance needs about 2.5 SUI: see its
+- **Not enough SUI.** Every transaction needs SUI for gas. Add some (on testnet, from the faucet). Token Issuance needs about 3.5 SUI in the wallet (the 2 SUI platform fee, plus room for up to 1.5 SUI of gas, of which about 1.05 SUI is used): see its
   [walkthrough](/blockchain/sui/token-issuance/walkthrough).
 
 ### A transaction failed

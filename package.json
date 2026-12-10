@@ -1,6 +1,6 @@
 {
   "name": "@meddleware/docs-site",
-  "version": "0.0.58",
+  "version": "0.0.59",
   "description": "Meddleware developer tools documentation site (docs.meddleware.co.uk) — VitePress. Blockchain-agnostic with Sui as the first active chain.",
   "homepage": "https://docs.meddleware.co.uk/",
   "author": "Meddleware <dev@meddleware.co.uk>",
@@ -43,23 +43,23 @@
     "access": "public"
   },
   "dependencies": {
-    "@meddleware/access-gate-client": "^0.0.14",
-    "@meddleware/design-tokens": "^0.1.16",
-    "@meddleware/sealed-storage-client": "^0.0.28",
-    "@meddleware/ui": "^0.1.49",
-    "@meddleware/vitepress-theme": "^0.0.10"
+    "@meddleware/access-gate-client": "^0.0.16",
+    "@meddleware/design-tokens": "^0.1.17",
+    "@meddleware/sealed-storage-client": "^0.0.29",
+    "@meddleware/ui": "^0.1.50",
+    "@meddleware/vitepress-theme": "^0.0.11"
   },
   "devDependencies": {
     "@lhci/cli": "^0.16.1",
-    "@meddleware/access-gate-gateway-client": "^0.0.23",
+    "@meddleware/access-gate-gateway-client": "^0.0.24",
     "@meddleware/access-gate-sui": "^0.0.14",
-    "@meddleware/frontend-config": "^0.0.19",
+    "@meddleware/frontend-config": "^0.0.20",
     "@meddleware/sealed-storage-sui": "^0.0.13",
     "@meddleware/token-issuance-template-sui": "^1.0.15",
-    "@meddleware/walrus-storage-client": "^0.0.36",
-    "@mysten/seal": "^1.5.0",
-    "@mysten/sui": "^2.36.0",
-    "@mysten/walrus": "~1.2.35",
+    "@meddleware/walrus-storage-client": "^0.0.37",
+    "@mysten/seal": "^2.0.4",
+    "@mysten/sui": "^3.1.1",
+    "@mysten/walrus": "^2.0.4",
     "@playwright/test": "~1.64.1",
     "@types/node": "~26.6.5",
     "@vitejs/plugin-vue": "^6.0.9",
@@ -120,6 +120,12 @@
       "skipDirs": [
         "api",
         "wire-api"
+      ],
+      "otherIds": [
+        {
+          "id": "0xbc02c5722a12687bee72c284f4683ff50c063a29e1b44884316a02cc2fd6ecbb",
+          "reason": "the roadmap snapshot signer's wallet address (testnet): a key, not a deployment; the page that shows it is the second source for checking a signed roadmap"
+        }
       ]
     }
   }
