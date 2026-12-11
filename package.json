@@ -52,9 +52,9 @@
   "devDependencies": {
     "@lhci/cli": "^0.16.1",
     "@meddleware/access-gate-gateway-client": "^0.0.24",
-    "@meddleware/access-gate-sui": "^0.0.14",
+    "@meddleware/access-gate-sui": "^0.0.16",
     "@meddleware/frontend-config": "^0.0.21",
-    "@meddleware/sealed-storage-sui": "^0.0.13",
+    "@meddleware/sealed-storage-sui": "^0.0.14",
     "@meddleware/token-issuance-template-sui": "^1.0.15",
     "@meddleware/walrus-storage-client": "^0.0.37",
     "@mysten/seal": "^2.0.4",
