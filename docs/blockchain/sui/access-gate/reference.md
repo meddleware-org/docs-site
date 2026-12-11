@@ -60,8 +60,8 @@ For checking in a [Sui explorer](https://suiscan.xyz). The superseded earlier pa
 
 | Thing | ID |
 | --- | --- |
-| `access_gate` package | `0xd7ddaa94b74330979b2b618fc81206d160a264f1c9ca148a77fa2144301388c9` |
-| `PlatformConfig` object | `0x3f81489df58233d96798f34ad44de325e1b4df7e4d615affe72ca181969ee7b5` |
+| `access_gate` package | `0xde8318d68e0b61c07fc7f5313819243a4f6a1354f73448ab87247a34e91c2b93` |
+| `PlatformConfig` object | `0x8e4540ea9f5a4194d086eb3224755ba2b94de49d6399c41a5dee48c2e8e6d6dc` |
 
 The contract is documented with its package and imported here: the [on-chain overview](/blockchain/sui/onchain/access-gate/overview) and
 [using passes and gates](/blockchain/sui/onchain/access-gate/user-guide).

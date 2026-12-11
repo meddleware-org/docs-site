@@ -51,8 +51,8 @@ These are the on-chain identifiers behind the tool, for checking in a [Sui explo
 
 | Thing | ID |
 | --- | --- |
-| `sealed_storage` package | `0x0c8f73490b14836e6a7a724fb46b242cb061d04a5f193fd637159997f8a1773d` |
-| `PolicyConfig` object (version gate) | `0xee0403ba15c250223527150d147f29bedfb1ec46bb2282c341be462ff0ad7d1a` |
+| `sealed_storage` package | `0x6fb041eda0ee9dab2bfa167c36c1b1a5917063648951db6ab6c82445b3054c67` |
+| `PolicyConfig` object (version gate) | `0xf93e9b7e9e41fccec820678072d9585fe2b4c8ad21def468ea91f3f2983ef4ac` |
 
 The contract's own documentation is imported from its package: the [on-chain overview](/blockchain/sui/onchain/sealed-storage/overview) and
 [what the policies allow](/blockchain/sui/onchain/sealed-storage/user-guide).
