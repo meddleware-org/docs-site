@@ -82,6 +82,8 @@ describe.skipIf(!existsSync(dist) && !process.env.REQUIRE_DIST)('the built site'
     for (const p of pages) {
       const html = readFileSync(p, 'utf8')
       for (const m of html.matchAll(/<(link|script|img|source|iframe|video|audio)\b[^>]*?\s(?:href|src|srcset)="([^"]*)"/g)) {
+        // A feed advertised with rel="alternate" is a link a reader follows, not something the page loads (feed autodiscovery, FU-0188).
+        if (m[1] === 'link' && /\brel="alternate"/.test(m[0])) continue
         if (external.test(m[2])) hits.push(`${rel(p)}: <${m[1]}> ${m[2]}`)
       }
     }
