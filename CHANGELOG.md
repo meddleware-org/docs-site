@@ -4,6 +4,10 @@ All notable changes to `@meddleware/docs` are documented here.
 
 ## [Unreleased]
 
+## [0.0.61] - 2026-12-12
+
+- The head advertises the platform's updates feed (RSS, JSON Feed and Atom) on every page (FU-0188).
+
 ## [0.0.60] - 2026-12-10
 
 - Moves to the republished testnet packages (`@meddleware/access-gate-client` 0.0.17, `@meddleware/sealed-storage-client` 0.0.30, FU-0244), `@meddleware/frontend-config` 0.0.21 with the documentation lint on, and Playwright 1.66 (FU-0152); the CI font step no longer needs python3. The testnet on-chain ids in the pages follow the republish.
